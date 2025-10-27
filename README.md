@@ -1,2 +1,2 @@
 # Book_Finder_App
-React Book Finder project using Open Library AP
+React Book Finder project using Open Library API
